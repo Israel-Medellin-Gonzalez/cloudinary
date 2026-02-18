@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica de Cloudinary</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Carga de Imágenes en Cloudinary</h1>
+        
+        <div class="upload-section">
+            <div class="file-input-wrapper">
+                <input type="file" id="fileinput" accept="image/*">
+                <label for="fileinput">Seleccionar imagen</label>
+            </div>
+            <p id="filename" class="filename-display"></p>
+        </div>
+
+        <div class="preview-section">
+            <img src="" alt="Previsualization" id="preview" class="image-preview">
+        </div>
+
+        <div class="button-section">
+            <button id="uploadBtn" onclick="subirimg()">Cargar imagen</button>
+            <div id="loadingIndicator" class="loading-indicator">
+                <span class="spinner"></span>
+                <span>Subiendo...</span>
+            </div>
+        </div>
+
+        <div id="message" class="message"></div>
+
+        <div class="result-section">
+            <img src="" alt="Imagen cargada desde Cloudinary" id="imagen" class="uploaded-image">
+            <p id="imageUrl" class="image-url"></p>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
